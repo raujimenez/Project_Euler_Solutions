@@ -24,6 +24,6 @@ int sqOfSum(){
     sum+= i;
   return sum * sum;
 }
-void main(){
+int main(){
   printf("%d - %d = %d",sqOfSum(), sumOfSq(), sqOfSum()-sumOfSq());
 }

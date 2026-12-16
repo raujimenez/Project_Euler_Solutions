@@ -15,7 +15,7 @@ int fib(int pos){ //using recursion just for practice
   return fib(pos - 1) + fib(pos - 2);
 }
 
-void main(){
+int main(){
   int i,sum = 0;
   for(i = 0; fib(i) < 4000000; i++) //checking to see if Fibonacci Number is less than 4,000,000
       if(fib(i) % 2 == 0) //is it even?
