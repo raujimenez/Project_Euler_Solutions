@@ -11,7 +11,7 @@ int isPrime(long int n){
       return 0;
   return 1;
 }
-void main(){
+int main(){
   long int sum = 2;
   for(int i = 3; i < 2000000; i+=2)
     if(isPrime(i))

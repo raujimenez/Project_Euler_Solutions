@@ -10,7 +10,7 @@ int div(int n){ //checks if evenly divisable by numbers between 0<x<21
       return 0;
   return 1;
 }
-void main(){
+int main(){
   int smallest = 2520, i;
   for(i = smallest; !div(i) ;i++);
   printf("smallest number  = %d", i);

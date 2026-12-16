@@ -57,7 +57,7 @@ int palindrome(int n){
   return 0;
 }
 
-void main(){
+int main(){
   int num1 = 999, num2 = 999;
   int j, i;
   for(i = num1; i > 99; i--){

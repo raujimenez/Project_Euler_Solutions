@@ -6,7 +6,7 @@
     What is the largest prime factor of the number 600851475143 ?
 */
 
-void main(){
+int main(){
   long int prime = 600851475143,i;
   for(i = 2; i * i < prime ;i++)
     while(prime % i == 0)

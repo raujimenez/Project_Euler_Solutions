@@ -13,7 +13,7 @@ int isPrime(int n){
   return 1;
 }
 
-void main(){
+int main(){
   int counter= 6, i;
   for(i = 14; counter < 10001; i++)
     if(isPrime(i))
